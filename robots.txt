@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pranavjeet123.github.io/little-sprouts-playschool-v1.0.0/sitemap.xml
